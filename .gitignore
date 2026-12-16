@@ -46,3 +46,7 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Firebase 설정 파일 (공개 저장소에 올리지 않음)
+google-services.json
+GoogleService-Info.plist
